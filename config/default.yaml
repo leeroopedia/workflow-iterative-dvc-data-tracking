@@ -1,0 +1,25 @@
+# DVC Data Tracking — Default Configuration
+#
+# These settings mirror DVC's configuration schema for the data tracking
+# workflow. Override via CLI flags or by editing this file.
+
+cache:
+  # Path to the cache directory (relative to workspace root)
+  dir: ".dvc/cache"
+
+  # Preferred link type for workspace files after caching
+  # Options: copy, symlink, hardlink, reflink
+  type: "copy"
+
+core:
+  # Automatically stage .dvc and .gitignore files via git add
+  autostage: false
+
+hashing:
+  # Hash algorithm for content addressing
+  # DVC uses md5 by default for compatibility
+  algorithm: "md5"
+
+  # Glob patterns to exclude from directory hashing
+  # Mirrors .dvcignore file patterns
+  ignore_patterns: []

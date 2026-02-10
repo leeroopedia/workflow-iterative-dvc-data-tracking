@@ -1,0 +1,6 @@
+# Core dependencies (Python standard library only for main functionality)
+# No external packages required — the workflow uses only stdlib modules:
+#   hashlib, json, os, pathlib, shutil, subprocess, glob, fnmatch
+
+# Testing
+pytest>=7.0
